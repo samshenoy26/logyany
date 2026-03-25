@@ -1,0 +1,6 @@
+{"app": "billing", "dst_ip": "8.8.8.8"}
+{"app": "checkout", "dst_ip": "10.0.0.5"}
+{"app": "auth", "dst_ip": "10.0.0.5"}
+{"app": "recommendation", "dst_ip": "10.0.0.6"}
+{"app": "search", "dst_ip": "1.1.1.1"}
+{"app": "analytics", "dst_ip": "93.184.216.34"}

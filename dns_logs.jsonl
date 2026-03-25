@@ -1,0 +1,6 @@
+{"host": "host1", "domain": "google.com", "ip": "8.8.8.8"}
+{"host": "host2", "domain": "evil.com", "ip": "10.0.0.5"}
+{"host": "host3", "domain": "evil.com", "ip": "10.0.0.5"}
+{"host": "host4", "domain": "github.com", "ip": "140.82.121.3"}
+{"host": "host2", "domain": "malware.net", "ip": "10.0.0.6"}
+{"host": "host5", "domain": "example.com", "ip": "93.184.216.34"}
